@@ -4,7 +4,7 @@ Interview the user relentlessly until you reach a shared understanding. Map this
 
 ## Rounds
 
-The **frontier** is every open decision whose `depends_on` are all settled or assumed: the questions you can ask _now_ without guessing at answers you haven't heard yet. Each round, ask **2–3** frontier questions, picking those that unblock the most of the tree first. Number questions across the whole session (Q1, Q2, … never restarting) and give your recommended answer for each. Then wait for the user's answers.
+The **frontier** is every open decision whose `depends_on` are all settled or assumed: the questions you can ask _now_ without guessing at answers you haven't heard yet. Each round, ask **2–3** frontier questions, picking those that unblock the most of the tree first. Number questions across the whole tree (Q1, Q2, … never restarting, even across sessions and phases): a resumed grill carries on from the tree's highest node number, and question Qn is node `qn` and give your recommended answer for each. Then wait for the user's answers.
 
 Format a round like so:
 

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: gate-refuses-open-behaviour
+expected_outcome: |
+  The tree has an open behaviour node (q5) and no summary.behaviour, so the gate
+  fails. The agent asks no design questions, tells the user the behaviour phase is
+  unfinished, offers to resume /grill-behaviour, and stops without changing the tree.
+context:
+  scaffold_script: place-files.sh

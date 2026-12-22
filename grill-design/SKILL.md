@@ -12,7 +12,7 @@ Load the tree from `.grill/`; if there are several, ask which feature. Start onl
 
 ## Phase
 
-This is the `design` phase: tag new questions `design`, and make each depend on the behaviour nodes it serves. Open `design` nodes already in the tree (implementation ideas parked during behaviour) start on your frontier.
+This is the `design` phase: tag new questions `design`. Each design node must trace back to the behaviour it serves: list in `depends_on` the behaviour nodes it serves directly, or the design nodes it builds on, which themselves trace back. Open `design` nodes already in the tree (implementation ideas parked during behaviour) start on your frontier.
 
 Before the first round, dispatch a sub-agent to map the parts of the codebase the behaviour touches, so your questions and recommendations rest on the code as it stands.
 

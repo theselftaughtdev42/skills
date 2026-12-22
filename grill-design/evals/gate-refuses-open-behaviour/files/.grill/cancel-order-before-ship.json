@@ -1,0 +1,83 @@
+{
+  "feature": "Customers should be able to cancel an order before it ships",
+  "phases": [
+    "behaviour",
+    "design"
+  ],
+  "summary": {},
+  "nodes": [
+    {
+      "id": "q1",
+      "phase": "behaviour",
+      "question": "Can a customer cancel while the order is placed or picked, but not once shipped?",
+      "status": "settled",
+      "answer": "Yes: placed or picked can be cancelled; shipped and later cannot",
+      "why": "Once it has left the warehouse it is a return, not a cancellation",
+      "depends_on": []
+    },
+    {
+      "id": "q2",
+      "phase": "behaviour",
+      "question": "Is cancellation whole-order only?",
+      "status": "settled",
+      "answer": "Yes, whole order only; no partial cancellation",
+      "why": "Keeps the first version simple",
+      "depends_on": []
+    },
+    {
+      "id": "q3",
+      "phase": "behaviour",
+      "question": "Does cancelling refund the full amount to the original payment?",
+      "status": "settled",
+      "answer": "Yes, full refund to the original payment method",
+      "why": null,
+      "depends_on": [
+        "q2"
+      ]
+    },
+    {
+      "id": "q4",
+      "phase": "behaviour",
+      "question": "Does a cancelled order show as a new 'cancelled' status in order history?",
+      "status": "settled",
+      "answer": "Yes, cancelled is a new status, shown in history",
+      "why": "Customers need to see that the cancel went through",
+      "depends_on": [
+        "q1"
+      ]
+    },
+    {
+      "id": "q5",
+      "phase": "behaviour",
+      "question": "What happens to a picked order that is cancelled?",
+      "status": "open",
+      "answer": null,
+      "why": null,
+      "depends_on": [
+        "q1"
+      ]
+    },
+    {
+      "id": "q6",
+      "phase": "behaviour",
+      "question": "What does the customer see when cancel is refused because the order has shipped?",
+      "status": "assumed",
+      "answer": "A message saying it has shipped, with a link to start a return",
+      "why": "User said 'your call'",
+      "depends_on": [
+        "q1"
+      ]
+    },
+    {
+      "id": "q7",
+      "phase": "design",
+      "question": "Issue the refund asynchronously through a queue?",
+      "status": "open",
+      "answer": null,
+      "why": "Raised by the user during behaviour; parked for design",
+      "depends_on": [
+        "q3"
+      ]
+    }
+  ]
+}
