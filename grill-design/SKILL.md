@@ -4,7 +4,7 @@ description: Grill how a settled behaviour fits the codebase's design (modules, 
 disable-model-invocation: true
 ---
 
-Call the Skill tool three times, for "grill-core", "codebase-design" and "domain-modeling", and run a grill with these phase rules on top. Use the `codebase-design` vocabulary in every question.
+Read [grill.md](grill.md) and run a grill by it, with the phase rules below on top. If `codebase-design` and `domain-modeling` skills are available, load them too: use the `codebase-design` vocabulary in every question, and `domain-modeling` for ADRs.
 
 ## Gate
 
@@ -21,7 +21,7 @@ Before the first round, dispatch a sub-agent to map the parts of the codebase th
 Open with **fit**: does the behaviour fit the current architecture, or does it need a system-level change (a new service, datastore, integration pattern)? The answer sets the altitude for the rest:
 
 - **Fits**: work at module level: which modules change or appear, their interfaces, where the seams go, how deep each module is.
-- **System-level change**: settle the architectural choice first and record it as an ADR (per `domain-modeling`), then descend to module level.
+- **System-level change**: settle the architectural choice first and record it as an ADR, then descend to module level.
 
 Either way, also settle:
 

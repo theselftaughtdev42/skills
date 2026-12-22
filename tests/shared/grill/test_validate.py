@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-VALIDATE = Path(__file__).parents[2] / "grill-core" / "validate.py"
+VALIDATE = Path(__file__).parents[3] / "shared" / "grill" / "validate.py"
 
 
 def node(id, phase="behaviour", status="settled", answer="Yes", depends_on=()):

@@ -1,7 +1,4 @@
----
-name: grill-core
-description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
----
+# Grill
 
 Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it. The tree lives on disk as JSON (see [The tree file](#the-tree-file)), so a grill survives summarisation and resumes in a later session.
 
@@ -36,12 +33,12 @@ Path: `.grill/<feature-slug>.json` at the repo root, the slug taken from the use
 ```json
 {
   "feature": "One-line ask, in the user's words",
-  "phases": ["general"],
-  "summary": { "general": "Short prose summary of what was decided in this phase" },
+  "phases": ["behaviour", "design"],
+  "summary": { "behaviour": "Short prose summary of what was decided in this phase" },
   "nodes": [
     {
       "id": "q1",
-      "phase": "general",
+      "phase": "behaviour",
       "question": "Should re-opened Orders keep their original number?",
       "status": "settled",
       "answer": "Yes, keep the original number",
@@ -52,7 +49,7 @@ Path: `.grill/<feature-slug>.json` at the repo root, the slug taken from the use
 }
 ```
 
-- `phases`: ordered. A plain grill uses `["general"]`; a phase skill supplies its own list. A node may depend only on nodes in its own or an earlier phase.
+- `phases`: ordered, as the skill using this file sets them. A node may depend only on nodes in its own or an earlier phase.
 - `status`:
   - `open`: not yet answered. `answer` is `null`.
   - `settled`: the user decided, including by accepting your recommendation.

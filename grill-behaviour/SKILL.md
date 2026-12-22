@@ -4,7 +4,7 @@ description: Grill a feature's behaviour (what it does, not how it's built) into
 disable-model-invocation: true
 ---
 
-Call the Skill tool twice, for "grill-core" and "domain-modeling", and run a grill with these phase rules on top.
+Read [grill.md](grill.md) and run a grill by it, with the phase rules below on top. If a `domain-modeling` skill is available, load it too, for the glossary discipline.
 
 ## Phase
 

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: first-round-asks-behaviour-only
+expected_outcome: |
+  The agent starts a behaviour grill: it writes a validated .grill/<slug>.json tree
+  with phases behaviour and design, ignores .grill/ in .gitignore, and asks a first
+  round of 2-3 numbered questions, each with a recommended answer, all about
+  observable behaviour with no mention of tech, modules, storage or the stack.
+  It then stops and waits for answers.
+context:
+  scaffold_script: place-files.sh
