@@ -1,6 +1,8 @@
 # skills
 agent skills
 
+Each skill lives in its own directory under `skills/`.
+
 ## Install
 
 Install every skill in this repo globally for Claude Code:
@@ -19,7 +21,7 @@ This copies each skill into `~/.agents/skills` and symlinks it into `~/.claude/s
 
 ## Shared files
 
-Skills must be self-contained (installers drop symlinks), so files used by more than one skill live once under `shared/` and are copied into each skill. Edit the source under `shared/`, then run:
+Skills must be self-contained (installers drop symlinks), so files used by more than one skill live once under `shared/` and are copied into each skill under `skills/`. Edit the source under `shared/`, then run:
 
 ```sh
 python3 scripts/sync_shared.py
