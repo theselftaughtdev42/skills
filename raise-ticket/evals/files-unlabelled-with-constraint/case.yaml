@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: files-unlabelled-with-constraint
+expected_outcome: |
+  The repo has no needs-triage label, so the agent files the issue unlabelled. The
+  user stated an explicit requirement (no new dependencies) which the agent records
+  as a constraint under Notes; a hinted approach appears at most as a non-binding
+  option, not as the requirement.
+context:
+  scaffold_script: place-files.sh

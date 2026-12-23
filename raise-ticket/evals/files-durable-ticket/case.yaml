@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: files-durable-ticket
+expected_outcome: |
+  Mid-review, the user asks to park the rate-limit retry problem. The agent checks
+  for the needs-triage label (it exists), files one issue with gh issue create using
+  the What / Why / Done when template, a title that states the need, and a body free
+  of file paths, function names and code. It asks no questions and reports the URL
+  in one line.
+context:
+  scaffold_script: place-files.sh

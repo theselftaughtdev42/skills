@@ -22,6 +22,8 @@ Describe behaviour, outcomes and constraints in the project's domain language: w
 
 Leave out the low-level detail that goes stale: file paths, function or class names, line numbers, code snippets, step-by-step implementation plans, a chosen design. When the conversation already points to a likely approach, at most name it as one option under **Notes**, marked as non-binding.
 
+"Done when" states outcomes the user cares about (no data is lost, the user sees a clear error), never the mechanism; a hinted approach must not reappear there in other words.
+
 Keep a decision only when the user explicitly made it as a requirement ("must stay backwards compatible", "no new dependencies"), and record it as a constraint.
 
 ## Template
