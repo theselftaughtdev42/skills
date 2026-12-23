@@ -22,7 +22,7 @@ def copies():
         for src in sorted((ROOT / "shared" / source).iterdir()):
             if src.is_file():
                 for skill in skills:
-                    yield src, ROOT / skill / src.name
+                    yield src, ROOT / "skills" / skill / src.name
 
 
 def main():
