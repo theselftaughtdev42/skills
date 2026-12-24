@@ -32,7 +32,7 @@ Path: `.grill/<feature-slug>.json` at the repo root, the slug taken from the use
 
 ```json
 {
-  "feature": "One-line ask, in the user's words",
+  "feature": "One-line ask, in the user's words, plus the ticket it came from, if any (#123)",
   "phases": ["behaviour", "design"],
   "summary": { "behaviour": "Short prose summary of what was decided in this phase" },
   "nodes": [

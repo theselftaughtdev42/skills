@@ -18,7 +18,14 @@ The issue tracker and triage label vocabulary should have been provided to you. 
 
 If the seams are already settled in a grill tree, use them as agreed. Otherwise, check with the user that these seams match their expectations.
 
-3. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
+3. Write the spec using the template below, then publish it to the project issue tracker, one issue per piece of work:
+
+- **The work started from a ticket** (named in the conversation or the grill tree's `feature`): fetch it, then turn that same issue into the spec, so the PR that implements the spec closes the ticket. Replace its body with the spec, retitle it if the title no longer states what will be built, and keep the original body verbatim at the end, collapsed in a `<details>` block titled "Original ticket". Carry anything its comments settled into the spec.
+- **No ticket**: create a new issue.
+
+A ticket the conversation only mentions as related is not the starting ticket; link to it from the spec. If it's unclear which ticket the work started from, ask.
+
+Apply the `ready-for-agent` triage label in place of any other triage label - no need for additional triage. Report the issue URL.
 
 <spec-template>
 
